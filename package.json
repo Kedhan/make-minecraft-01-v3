@@ -1,0 +1,33 @@
+{
+  "name": "make-minecraft-01-v3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Skyfall Archipelago — a gravity-flip voxel sandbox across three floating islands, built for the make.fun make-minecraft-01 bounty.",
+  "homepage": "https://make.fun/bounty/make-minecraft-01",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kedhan/make-minecraft-01-v3.git"
+  },
+  "scripts": {
+    "serve": "node tools/serve.mjs 4173",
+    "playtest": "node tools/playtest.mjs",
+    "capture": "node tools/capture.mjs",
+    "dossier": "node main.ts",
+    "check": "node --check game/src/main.js && node --check game/src/world.js && node --check game/src/player.js && node --check tools/serve.mjs && node --check tools/playtest.mjs && node --check tools/capture.mjs"
+  },
+  "keywords": [
+    "makefun",
+    "voxel",
+    "webgl",
+    "game",
+    "bounty"
+  ],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Kedhan/make-minecraft-01-v3/issues"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.1"
+  }
+}
