@@ -1,8 +1,8 @@
 # Skyfall Archipelago
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty%20make--minecraft--01-7ef4ff?style=flat-square)](https://make.fun/bounty/make-minecraft-01?ref=b7ptf3wv)
-[![built with an AI agent](https://img.shields.io/badge/built%20with-AI%20agent-a99bff?style=flat-square)](https://make.fun/bounty/make-minecraft-01?ref=b7ptf3wv)
-[![referral code](https://img.shields.io/badge/invite%20code-b7ptf3wv-ffd166?style=flat-square)](https://make.fun/bounty/make-minecraft-01?ref=b7ptf3wv)
+[![make.fun · make-minecraft-01](https://make.fun/badge/make-minecraft-01.svg)](https://make.fun/bounty/make-minecraft-01?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+[![rank](https://make.fun/badge/make-minecraft-01/Kedhan/make-minecraft-01-v3/rank.svg)](https://make.fun/bounty/make-minecraft-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+[![reward](https://make.fun/badge/make-minecraft-01/Kedhan/make-minecraft-01-v3/reward.svg)](https://make.fun/bounty/make-minecraft-01?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
 
 A gravity-flip voxel sandbox across three floating islands: walk their crowns, flip gravity to walk their bellies, mine and build, and pry five sky-crystals loose before the void takes your last life.
 
